@@ -1,0 +1,30 @@
+# Visual Studio/.NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+**/[Rr]elease/
+**/[Dd]ebug/
+
+# NuGet
+*.nupkg
+packages/
+*.snupkg
+
+# Logs
+*.log
+
+# Others
+*.Cache
+*.orig
+*.tmp
+Thumbs.db
+Desktop.ini
